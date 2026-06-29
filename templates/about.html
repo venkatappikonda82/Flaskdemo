@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+
+{% block title %}About | Flask Demo{% endblock %}
+
+{% block content %}
+<div class="row align-items-center gy-5">
+  <div class="col-lg-6">
+    <span class="hero-badge mb-3">About the project</span>
+    <h2 class="fw-bold">A modern design system for Flask</h2>
+    <p class="lead mt-3">This sample website demonstrates how to build a polished Flask app with structured templates, clean component layouts, and a cohesive brand palette.</p>
+    <p class="text-muted">The project uses Bootstrap 5 for responsive grid layouts, utility classes, and reusable UI patterns while keeping the content easy to customize for your own product or service.</p>
+    <div class="row g-3 mt-4">
+      <div class="col-sm-6">
+        <div class="card card-modern h-100 border-0">
+          <div class="card-body">
+            <h5 class="card-title text-dark">Scalable structure</h5>
+            <p class="card-text text-muted">Organize templates, static assets, and views cleanly so the project can grow with new pages and features.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6">
+        <div class="card card-modern h-100 border-0">
+          <div class="card-body">
+            <h5 class="card-title text-dark">Fast prototyping</h5>
+            <p class="card-text text-muted">Build landing pages and marketing content quickly with consistent spacing, typography, and buttons.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col-lg-6">
+    <div class="card card-modern border-0 overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" class="card-img-top" alt="Team collaboration">
+      <div class="card-body">
+        <h5 class="card-title text-dark">Designed for teams</h5>
+        <p class="card-text text-muted">Use this template as a starting point for SaaS landing pages, digital agencies, or personal portfolios.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="mt-5">
+  <h3 class="fw-bold">What you can build</h3>
+  <p class="text-muted">These example sections illustrate how the same design system can support different types of content across pages.</p>
+  <div class="row row-cols-1 row-cols-md-3 g-4 mt-3">
+    <div class="col">
+      <div class="card card-modern h-100 border-0">
+        <div class="card-body">
+          <span class="d-inline-block mb-2 p-2 rounded-3 bg-blue text-white">01</span>
+          <h5 class="card-title text-dark">Marketing landing pages</h5>
+          <p class="card-text text-muted">Create clear conversion funnels with prominent CTAs, feature highlights, and testimonials.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card card-modern h-100 border-0">
+        <div class="card-body">
+          <span class="d-inline-block mb-2 p-2 rounded-3 bg-red text-white">02</span>
+          <h5 class="card-title text-dark">Product showcases</h5>
+          <p class="card-text text-muted">Showcase product benefits in a concise, visually consistent layout that feels trustworthy.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card card-modern h-100 border-0">
+        <div class="card-body">
+          <span class="d-inline-block mb-2 p-2 rounded-3 bg-green text-white">03</span>
+          <h5 class="card-title text-dark">Consulting services</h5>
+          <p class="card-text text-muted">Add service descriptions, pricing tables, and contact forms to turn visitors into leads.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

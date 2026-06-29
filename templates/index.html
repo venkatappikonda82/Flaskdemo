@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block title %}Home | Flask Demo{% endblock %}
+
+{% block content %}
+<div class="hero-card mb-5">
+  <div class="row align-items-center gy-4">
+    <div class="col-lg-7">
+      <span class="hero-badge mb-3">Flask & Google-style design</span>
+      <h1 class="display-5 fw-bold text-dark">Modern website branding with bold color accents</h1>
+      <p class="lead mt-4">A polished Flask application styled with clean spacing, friendly typography, and Google-inspired button colors.</p>
+      <div class="d-flex flex-wrap gap-3 mt-4">
+        <a class="btn btn-primary btn-lg" href="{{ url_for('about') }}">Learn More</a>
+        <a class="btn btn-outline-primary btn-lg" href="{{ url_for('contact') }}">Contact Us</a>
+      </div>
+    </div>
+    <div class="col-lg-5">
+      <div class="card card-modern p-4 border-0">
+        <div class="card-body text-center">
+          <h5 class="fw-bold mb-3">Built for clarity</h5>
+          <p class="text-muted mb-0">Launch a modern landing page quickly with responsive navigation, flexible content blocks, and a cohesive color system.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row row-cols-1 row-cols-md-3 g-4 mt-4">
+  <div class="col">
+    <div class="card h-100 card-modern">
+      <div class="card-body">
+        <h5 class="card-title text-dark">Responsive Layout</h5>
+        <p class="card-text text-muted">Optimized for mobile, tablet, and desktop screens with Bootstrap utility classes.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100 card-modern">
+      <div class="card-body">
+        <h5 class="card-title text-dark">Clean Navigation</h5>
+        <p class="card-text text-muted">A streamlined navbar keeps the site simple and easy to move between pages.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100 card-modern">
+      <div class="card-body">
+        <h5 class="card-title text-dark">Contact Ready</h5>
+        <p class="card-text text-muted">Use the Contact page to capture messages and show flash notifications cleanly.</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

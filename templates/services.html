@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+
+{% block title %}Services | Flask Demo{% endblock %}
+
+{% block content %}
+<div class="hero-card">
+  <div class="row align-items-center gy-4">
+    <div class="col-lg-8">
+      <span class="hero-badge mb-3">Our Services</span>
+      <h2 class="fw-bold">Solutions designed for modern teams</h2>
+      <p class="lead mt-3">Discover tailored services that help your business move faster and work smarter with elegant digital experiences.</p>
+    </div>
+    <div class="col-lg-4">
+      <div class="card card-modern border-0">
+        <div class="card-body">
+          <p class="text-muted mb-2">Ready to scale?</p>
+          <h5 class="fw-bold">Book a demo today</h5>
+          <p class="text-muted">Talk to our team and see how we can help you launch with confidence.</p>
+          <a href="{{ url_for('contact') }}" class="btn btn-primary">Get in touch</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row row-cols-1 row-cols-md-3 g-4 mt-4">
+  <div class="col">
+    <div class="card card-modern h-100 border-0">
+      <div class="card-body">
+        <h5 class="card-title text-dark">Design systems</h5>
+        <p class="card-text text-muted">Create visual systems and templates that keep your pages consistent and easy to maintain.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card card-modern h-100 border-0">
+      <div class="card-body">
+        <h5 class="card-title text-dark">Landing pages</h5>
+        <p class="card-text text-muted">Build high-converting landing experiences with strong headlines, benefits, and action prompts.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card card-modern h-100 border-0">
+      <div class="card-body">
+        <h5 class="card-title text-dark">Technical implementation</h5>
+        <p class="card-text text-muted">Use Flask and Bootstrap to ship fast, or extend the stack with APIs and integrations later.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row row-cols-1 row-cols-md-2 g-4 mt-4">
+  <div class="col">
+    <div class="card card-modern h-100 border-0">
+      <div class="card-body">
+        <h5 class="card-title text-dark">Brand strategy</h5>
+        <p class="card-text text-muted">Refine your message with a simple content structure that connects with your audience.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card card-modern h-100 border-0">
+      <div class="card-body">
+        <h5 class="card-title text-dark">Analytics & reporting</h5>
+        <p class="card-text text-muted">Track engagement and optimize your pages based on real visitor behavior.</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

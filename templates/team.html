@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+
+{% block title %}Team | Flask Demo{% endblock %}
+
+{% block content %}
+<div class="hero-card">
+  <div class="row align-items-center gy-4">
+    <div class="col-lg-7">
+      <span class="hero-badge mb-3">Meet the team</span>
+      <h2 class="fw-bold">Trusted, collaborative, and focused on your success</h2>
+      <p class="lead mt-3">Our team brings design thinking, technical execution, and communication together so you can launch with confidence.</p>
+    </div>
+    <div class="col-lg-5">
+      <div class="card card-modern border-0">
+        <div class="card-body">
+          <h5 class="fw-bold">Smart collaboration</h5>
+          <p class="text-muted mb-0">We help teams align around goals, tooling, and execution with a clear workflow.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row row-cols-1 row-cols-md-3 g-4 mt-4">
+  <div class="col">
+    <div class="card card-modern h-100 border-0 text-center">
+      <div class="card-body">
+        <div class="mb-3 rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center" style="width:60px; height:60px;">AB</div>
+        <h5 class="card-title text-dark">Alex Bloom</h5>
+        <p class="card-text text-muted">Product lead focused on user experience, product strategy, and launch readiness.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card card-modern h-100 border-0 text-center">
+      <div class="card-body">
+        <div class="mb-3 rounded-circle bg-success text-white d-inline-flex align-items-center justify-content-center" style="width:60px; height:60px;">MC</div>
+        <h5 class="card-title text-dark">Maya Carter</h5>
+        <p class="card-text text-muted">Technical architect specializing in backend APIs, integrations, and performance.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card card-modern h-100 border-0 text-center">
+      <div class="card-body">
+        <div class="mb-3 rounded-circle bg-warning text-dark d-inline-flex align-items-center justify-content-center" style="width:60px; height:60px;">SR</div>
+        <h5 class="card-title text-dark">Sam Rivera</h5>
+        <p class="card-text text-muted">Design strategist with a focus on visual systems, content, and brand clarity.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="mt-5 card card-modern border-0">
+  <div class="card-body">
+    <h3 class="fw-bold">Why we work this way</h3>
+    <p class="text-muted">We blend design, development, and storytelling to build web experiences that feel simple and effective. Every page is built to look great, scale easily, and support your business goals.</p>
+  </div>
+</div>
+{% endblock %}
